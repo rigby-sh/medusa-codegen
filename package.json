@@ -22,13 +22,13 @@
   "dependencies": {
     "@inquirer/prompts": "^5.0.1",
     "@inquirer/select": "^2.3.1",
-    "@langchain/community": "^0.0.54",
-    "@langchain/openai": "^0.0.28",
+    "@langchain/community": "^1.1.9",
+    "@langchain/openai": "^1.2.3",
     "@medusajs/medusa-js": "^6.1.8",
     "axios": "^1.6.8",
     "chalk": "^5.3.0",
     "inquirer": "^9.2.19",
-    "langchain": "^0.1.37",
+    "langchain": "^1.2.15",
     "ollama": "^0.5.0",
     "tsx": "^4.7.2"
   }
